@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>EcoTrade – Layanan Pengepulan Sampah</title>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="c-man" viewBox="0 0 120 200"><ellipse cx="60" cy="194" rx="36" ry="5" fill="#000" opacity=".13"/><rect x="41" y="108" width="16" height="70" rx="7" fill="#b7b2c9"/><rect x="62" y="108" width="16" height="70" rx="7" fill="#a49fba"/><rect x="36" y="173" width="24" height="11" rx="5.5" fill="#2e4a8f"/><rect x="62" y="173" width="26" height="11" rx="5.5" fill="#2e4a8f"/><ellipse cx="88" cy="68" rx="27" ry="31" fill="#5c9a45"/><path d="M80 38c5-7 17-5 19 3" stroke="#3f7a2f" stroke-width="5" fill="none" stroke-linecap="round"/><text x="88" y="77" text-anchor="middle" font-size="26" fill="#dff3c9">♻</text><rect x="34" y="52" width="50" height="62" rx="17" fill="#5b3fa8"/><rect x="76" y="44" width="13" height="38" rx="6.5" fill="#5b3fa8" transform="rotate(28 82 62)"/><circle cx="97" cy="44" r="7" fill="#f0bd94"/><rect x="22" y="58" width="13" height="46" rx="6.5" fill="#5b3fa8" transform="rotate(10 28 58)"/><circle cx="28" cy="106" r="7" fill="#f0bd94"/><rect x="53" y="45" width="15" height="12" fill="#eeb98f"/><circle cx="60" cy="33" r="17" fill="#f4c7a1"/><path d="M43 31c-1-15 9-22 18-22 10 0 18 7 17 19-5-6-13-8-21-6-6 2-10 5-14 9z" fill="#3b2a22"/><circle cx="54" cy="35" r="2" fill="#2a1d18"/><circle cx="67" cy="35" r="2" fill="#2a1d18"/><path d="M54 42q6.5 5.5 13 0" stroke="#a5503a" stroke-width="2.2" fill="none" stroke-linecap="round"/></symbol>
+<symbol id="c-woman" viewBox="0 0 130 150"><ellipse cx="66" cy="146" rx="48" ry="5" fill="#000" opacity=".13"/><rect x="20" y="118" width="64" height="21" rx="10" fill="#3d3b78"/><rect x="74" y="98" width="21" height="42" rx="10" fill="#3d3b78"/><rect x="72" y="136" width="30" height="9" rx="4.5" fill="#ece6da"/><rect x="24" y="137" width="26" height="8" rx="4" fill="#ece6da"/><rect x="28" y="62" width="46" height="62" rx="17" fill="#e2547d"/><rect x="58" y="88" width="54" height="42" rx="5" fill="#c99358"/><path d="M58 100h54" stroke="#a97a43" stroke-width="3"/><text x="85" y="123" text-anchor="middle" font-size="20" fill="#f4e3c4">♻</text><rect x="55" y="82" width="14" height="34" rx="7" fill="#e2547d" transform="rotate(-72 62 99)"/><circle cx="97" cy="90" r="6.5" fill="#f0bd94"/><circle cx="33" cy="58" r="8" fill="#2f2420"/><circle cx="51" cy="52" r="16" fill="#f1bd95"/><path d="M34 47c2-12 12-18 23-17 10 1 16 8 16 17z" fill="#e8c13a"/><rect x="58" y="43" width="22" height="6" rx="3" fill="#cfa82c"/><circle cx="46" cy="56" r="1.9" fill="#2a1d18"/><circle cx="58" cy="56" r="1.9" fill="#2a1d18"/><path d="M46 62q6 5 12 0" stroke="#a5503a" stroke-width="2" fill="none" stroke-linecap="round"/></symbol>
+<symbol id="c-bin" viewBox="0 0 90 110"><ellipse cx="45" cy="106" rx="30" ry="4" fill="#000" opacity=".13"/><path d="M14 38h62l-5 60a8 8 0 0 1-8 7H27a8 8 0 0 1-8-7z" fill="#7fb54a"/><path d="M10 30 72 12l4 10L14 40z" fill="#5f9a36"/><rect x="12" y="34" width="66" height="8" rx="4" fill="#6aa83c"/><circle cx="33" cy="62" r="4.5" fill="#23401a"/><circle cx="57" cy="62" r="4.5" fill="#23401a"/><circle cx="34.5" cy="60.5" r="1.4" fill="#fff"/><circle cx="58.5" cy="60.5" r="1.4" fill="#fff"/><path d="M37 72q8 8 16 0" stroke="#23401a" stroke-width="3" fill="none" stroke-linecap="round"/><text x="45" y="96" text-anchor="middle" font-size="14" fill="#e8f7d4">♻</text><circle cx="27" cy="104" r="5" fill="#2c3b2a"/><circle cx="63" cy="104" r="5" fill="#2c3b2a"/></symbol>
+</svg>
+<div id="ld"><div class="ll">♻</div><h2>EcoTrade</h2><p id="lt">Menyiapkan layanan…</p><div class="bar"><i id="bf"></i></div></div>
+<div id="hm" hidden>
+  <button class="th" id="th3" type="button" aria-label="Ganti tema terang atau gelap" style="position:absolute;top:calc(env(safe-area-inset-top,0px) + 14px);right:14px">🌙</button>
+  <div class="hw">
+    <div class="logo"><i style="background:var(--g);color:#fff">♻</i><div>EcoTrade<small>Layanan pengepulan sampah Unisba</small></div></div>
+    <div class="hero"><div><span class="pill">Titik kumpul RT dan kos sekitar UNISBA</span>
+    <h1>Ubah sampah jadi <span class="hl">rupiah</span></h1>
+    <p>Kelola sampah anorganik dan minyak jelantah dari titik kumpul kos atau RT di Tamansari, Ranggamalela, dan Purnawarman. Catat stoknya, pantau estimasi nilainya, lalu dijemput mitra setiap Rabu. Penjemputan mulai 5 kg atau 5 liter dengan ongkir Rp5.000 yang dipotong dari nilai sampah, dan gratis ongkir mulai 10 kg atau 10 liter.</p>
+    <div class="hb"><button class="btn" id="hl" type="button">Masuk</button><button class="gh" id="hr" type="button">Daftar</button><button class="gh" id="hg" type="button">Lihat sebagai tamu</button></div></div>
+    <svg class="art" viewBox="0 0 380 220" role="img" aria-label="Ilustrasi warga memilah dan membawa sampah"><circle cx="318" cy="46" r="30" fill="#f3dc2f" opacity=".55"/><ellipse cx="190" cy="209" rx="180" ry="11" fill="#1b7a3d" opacity=".2"/><use href="#c-woman" x="8" y="66" width="124" height="143"/><use href="#c-man" x="122" y="40" width="100" height="167"/><use href="#c-bin" x="252" y="88" width="100" height="122"/></svg></div>
+    <div class="h3" id="hi"></div>
+    <h3 style="margin:28px 0 0">Cara kerja</h3>
+    <div class="sp4"><div><b>Pilah dan setor</b>Penghuni kos setor tiap hari ke karung pilah dan jeriken. Warga setor ke Pos RT tiap Selasa.</div><div><b>Catat stok kolektif</b>Penjaga kos atau koordinator RT mencatat setoran dan memantau kuota jemput.</div><div><b>Jemput hari Rabu</b>Mitra mengangkut stok kolektif sekaligus, lalu menimbangnya.</div><div><b>Manfaat bersama</b>Hasilnya kembali untuk penghuni kos atau warga RT.</div></div>
+    <h3 style="margin:28px 0 0">Mengapa EcoTrade</h3>
+    <div class="w4"><div class="card"><b>Terpadu 2 dalam 1</b><p class="mu">Botol plastik PET, kardus, kaleng, dan minyak jelantah dikelola dalam satu pintu.</p></div><div class="card"><b>Titik kumpul komunal</b><p class="mu">Dikelola pengurus RT dan pemilik atau penjaga kos agar catatan akurat, volume cepat terkumpul, dan ongkos jemput efisien.</p></div><div class="card"><b>Manfaat bersama</b><p class="mu">Hasil penjualan kolektif untuk galon air minum atau token listrik area umum di kos, serta kas sosial atau iuran kebersihan di RT.</p></div><div class="card"><b>Web tanpa instal</b><p class="mu">Cukup buka tautan di Chrome atau WhatsApp. Tidak perlu mengunduh aplikasi.</p></div></div>
+    <div class="card" style="margin-top:14px"><div class="tw"><table class="cmpt"><thead><tr><th>Pembeda</th><th>Gerobak sampah mingguan</th><th>Tukang rongsok keliling</th><th>EcoTrade</th></tr></thead><tbody><tr><td><b>Pengelolaan</b></td><td data-l="Gerobak sampah mingguan">Sampah tercampur</td><td data-l="Tukang rongsok keliling">Tidak menerima jelantah eceran</td><td data-l="EcoTrade">Anorganik dan jelantah terpilah, satu pintu</td></tr><tr><td><b>Uang</b></td><td data-l="Gerobak sampah mingguan">Warga membayar iuran</td><td data-l="Tukang rongsok keliling">Harga ditentukan sepihak</td><td data-l="EcoTrade">Harga acuan terbuka dan estimasi saldo langsung terlihat</td></tr><tr><td><b>Jadwal</b></td><td data-l="Gerobak sampah mingguan">Mingguan</td><td data-l="Tukang rongsok keliling">Tidak menentu</td><td data-l="EcoTrade">Terjadwal setiap Rabu</td></tr></tbody></table></div></div>
+  </div>
+</div>
+<div id="au" hidden>
+  <button class="th" id="th2" type="button" aria-label="Ganti tema terang atau gelap" style="position:absolute;top:calc(env(safe-area-inset-top,0px) + 14px);right:14px">🌙</button>
+  <div class="card lb">
+    <svg viewBox="0 0 90 110" aria-hidden="true" style="position:absolute;top:-56px;right:20px;width:56px;height:68px"><use href="#c-bin"/></svg>
+    <div class="logo"><i style="background:var(--g);color:#fff">♻</i><div>EcoTrade<small>Layanan pengepulan sampah Unisba</small></div></div>
+    <div class="tb"><button type="button" class="on" data-r="user">RT / Kos</button><button type="button" data-r="admin">Mitra pengepul</button><button type="button" data-r="su">Admin</button></div>
+    <form id="rf" class="lf" hidden>
+      <h3>Daftar akun pengelola titik kumpul</h3>
+      <label>Daftar sebagai<select id="rt"><option>Pengurus RT</option><option>Pemilik Kos</option><option>Penjaga Kos</option></select></label>
+      <label>Nama RT atau kos<input id="rk" required placeholder="Contoh: RT 03 RW 05 Tamansari atau Kos Melati"></label>
+      <p class="mu">Nama RT atau kos ini terlihat oleh tamu.</p>
+      <label>Nama lengkap<input id="rn" required autocomplete="name"></label>
+      <label>No. HP<input id="ri" type="tel" required autocomplete="username"></label>
+      <label>Kata sandi<input id="rw" type="password" minlength="6" required autocomplete="new-password"></label>
+      <p class="er" id="re" role="alert"></p>
+      <button class="btn" type="submit" style="width:100%">Daftar</button>
+      <button class="gh" type="button" id="rb">Kembali ke halaman masuk</button>
+    </form>
+    <form id="mf" class="lf" hidden>
+      <h3>Daftar mitra pengepul</h3>
+      <label>Nama usaha atau bank sampah<input id="mrU" required></label>
+      <label>Nama penanggung jawab<input id="mrP" required autocomplete="name"></label>
+      <label>No. HP atau WhatsApp<input id="mrH" type="tel" required autocomplete="username"></label>
+      <label>Area layanan<select id="mrA"></select></label>
+      <label>Alamat usaha<input id="mrL" required></label>
+      <label>Armada penjemputan<select id="mrR"><option>Motor roda tiga</option><option>Mobil pickup</option><option>Truk</option><option>Belum ada, hanya terima antar sendiri</option></select></label>
+      <label>Jam operasional<input id="mrO" required placeholder="Contoh: Senin sampai Sabtu, 08.00–16.00"></label>
+      <fieldset class="qf"><legend>Menerima</legend><label><input type="checkbox" name="mjn" value="Sampah anorganik" checked>Sampah anorganik</label><label><input type="checkbox" name="mjn" value="Minyak jelantah">Minyak jelantah</label></fieldset>
+      <label>Kata sandi<input id="mrW" type="password" minlength="6" required autocomplete="new-password"></label>
+      <p class="er" id="mrE" role="alert"></p>
+      <button class="btn" type="submit" style="width:100%">Daftar sebagai mitra</button>
+      <button class="gh" type="button" id="mb2">Kembali ke halaman masuk</button>
+    </form>
+    <form id="lf" class="lf">
+      <label><span id="ul">No. HP</span><input id="lu" required autocomplete="username"></label>
+      <label>Kata sandi<input id="lp" type="password" required autocomplete="current-password"></label>
+      <p class="mu" id="uh">Khusus pengurus RT serta pemilik atau penjaga kos. Warga dan penghuni kos masuk sebagai tamu.</p>
+      <p class="er" id="er" role="alert"></p>
+      <button class="btn" type="submit" style="width:100%">Masuk</button>
+      <button class="gh" type="button" id="gb">Masuk sebagai tamu</button>
+      <p class="mu ct" id="rgp">Belum punya akun? <button class="lk2" type="button" id="rg">Daftar</button></p>
+    </form>
+  </div>
+</div>
+<aside class="sb" id="sb">
+  <div class="logo"><i>♻</i><div>EcoTrade<small>Layanan pengepulan sampah Unisba</small></div></div>
+  <nav id="nu">
+    <a href="#dashboard" data-v="dashboard">🏠 Dashboard</a>
+    <a href="#anorganik" data-v="anorganik">🧴 Anorganik</a>
+    <a href="#jelantah" data-v="jelantah">🛢️ Jelantah</a>
+    <a href="#peta" data-v="peta">🗺️ Peta mitra</a>
+    <a href="#riwayat" data-v="riwayat">🕑 Riwayat penjemputan</a>
+    <a href="#tukar" data-v="tukar">🎁 Manfaat &amp; poin</a>
+    <a href="#poster" data-v="poster">🖨️ Poster</a>
+    <a href="#edukasi" data-v="edukasi">📚 Edukasi</a>
+    <a href="#harga" data-v="harga">💰 Harga sampah</a>
+  </nav>
+  <nav id="ng" hidden><a href="#dashboard" data-v="dashboard">🏠 Dashboard</a><a href="#harga" data-v="harga">💰 Harga sampah</a><a href="#ajukan" data-v="ajukan">🚛 Jemput hari Rabu</a><a href="#anorganik" data-v="anorganik">🧴 Anorganik</a><a href="#jelantah" data-v="jelantah">🛢️ Jelantah</a><a href="#edukasi" data-v="edukasi">📚 Edukasi</a><a href="#peta" data-v="peta">🗺️ Peta mitra</a><a href="#poster" data-v="poster">🖨️ Poster</a></nav>
+  <nav id="na" hidden><a href="#admin" data-v="admin">📊 Dashboard admin</a><a href="#kelola" data-v="kelola">📋 Kelola permintaan</a><a href="#atur" data-v="atur">⚙️ Atur harga</a><a href="#laporan" data-v="laporan">📈 Laporan</a><a href="#peta" data-v="peta">🗺️ Peta mitra</a></nav>
+  <div class="u"><b id="un">Mahasiswa Unisba</b><span id="ur">Universitas Islam Bandung</span><br><button class="lo" id="lo" type="button">Keluar</button></div>
+</aside>
+<div class="main">
+  <header>
+    <div class="brand"><svg viewBox="0 0 90 110" aria-hidden="true"><use href="#c-bin"/></svg></div>
+    <div><h1 id="t">Dashboard</h1><small>Beranda / <span id="bc">Dashboard</span></small></div>
+    <div class="sp"></div>
+    <button class="bt" id="bl" type="button" aria-label="Notifikasi">🔔<b class="bd" id="bn" hidden>0</b></button>
+    
+    <div class="chip"><div class="av" id="av">MU</div><span id="cn">Mahasiswa Unisba</span></div>
+  </header>
+  <div class="page">
+  <div class="card" id="gv" hidden style="margin-bottom:18px"><label style="display:flex;flex-direction:column;gap:5px;font-weight:600;font-size:13px">Lihat tampilan akun RT / Kos<select id="gvs"></select></label><p class="mu" style="margin:8px 0 0">Mode tamu: hanya lihat. Nama pemegang akun, nomor HP, dan alamat disembunyikan.</p></div>
+
+  <section id="v-dashboard">
+    <div class="banner">
+      <svg class="bc" viewBox="0 0 220 120" aria-hidden="true"><use href="#c-woman" x="4" y="20" width="87" height="100"/><use href="#c-man" x="88" y="0" width="72" height="120"/><use href="#c-bin" x="142" y="27" width="76" height="93"/></svg>
+      <h2 id="bh">Selamat datang di EcoTrade</h2>
+      <p id="bp">Catat setoran titik kumpul, daftar jemput hari Rabu, dan salurkan hasilnya untuk kepentingan bersama.</p>
+      <a class="btn" id="bb" href="#ajukan">Jemput hari Rabu</a>
+    </div>
+    <div class="wl" id="wl" hidden>
+      <svg class="wl-art" viewBox="0 0 90 110" aria-hidden="true"><use href="#c-bin"/></svg>
+      <div class="wl-top"><span>Saldo kas bersama</span><button class="wl-eye" id="we" type="button" aria-label="Tampilkan atau sembunyikan saldo">👁️</button></div>
+      <div class="wl-bal" id="wb">Rp0</div>
+      <div class="wl-row"><div><small>Poin hijau</small><b id="wp">0</b></div><div><small>Stok anorganik</small><b id="ws">0 kg</b></div><div><small>Stok jelantah</small><b id="wj">0 L</b></div></div>
+      <div class="wl-est" id="wst"></div>
+      <div class="wl-next" id="wn"></div>
+    </div>
+    <div class="card" id="qm" style="margin-bottom:18px"><h3>Menu penting</h3><div class="qa"><a href="#ajukan"><i>🚛</i>Jemput</a><a href="#tukar" data-u><i>🎁</i>Manfaat</a><a href="#riwayat" data-u><i>🕑</i>Riwayat</a><a href="#harga"><i>💰</i>Harga</a><a href="#peta"><i>🗺️</i>Peta mitra</a><a href="#edukasi"><i>📚</i>Edukasi</a><a href="#poster"><i>🖨️</i>Poster</a><a href="#dashboard" data-bg data-u><i>🏅</i>Lencana</a></div></div>
+    <div class="ms"><svg class="mb" viewBox="0 0 90 110" aria-hidden="true"><use href="#c-bin"/></svg><button class="bub" id="bub" type="button" aria-live="polite"></button></div>
+    <div class="card" id="pa" style="margin-bottom:18px" hidden></div>
+    <div class="g4" id="stats"></div>
+    <div class="card" id="co" style="margin-bottom:18px"></div>
+    <div class="card" id="sm" style="margin-bottom:18px"></div>
+    <div class="card" id="bg" style="margin-bottom:18px" hidden></div>
+    <div class="card" id="tw" style="margin-bottom:18px" hidden></div>
+    <div class="card" id="nm" style="margin-bottom:18px" hidden></div>
+    <div class="card" id="fd" style="margin-bottom:18px" hidden></div>
+    <div class="g2">
+      <div class="card"><h3>Terjual per bulan (kg + liter)</h3><svg id="ch" viewBox="0 0 360 170" width="100%" role="img" aria-label="Grafik sampah terkumpul per bulan"></svg></div>
+      <div class="card"><h3>Jadwal rutin dan pengumuman</h3>
+        <ul class="ls">
+          <li><b>Setiap hari: setor di kos</b><span class="mu">Penghuni memasukkan sampah ke karung pilah dan jeriken, tanpa membuka aplikasi.</span></li>
+          <li><b>Setiap Selasa: setor ke Pos RT</b><span class="mu">Warga mengumpulkan sepekan di rumah, lalu menyetor serentak. Ini juga batas daftar jemput.</span></li>
+          <li><b>Setiap Rabu, 09.00–11.00: dijemput mitra</b><span class="mu">Jadwal berikutnya <span class="nsun"></span></span></li>
+          <li><b>Poin hijau</b><span class="mu">1 kg anorganik atau 1 liter jelantah yang terjual bernilai 10 poin.</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="card" id="rcc"><h3>Permintaan terbaru</h3><div class="tw"><table><thead><tr><th>Kode</th><th>Jadwal</th><th>Lokasi</th><th>Berat</th><th>Nilai</th><th>Status</th></tr></thead><tbody id="rc"></tbody></table></div></div>
+  </section>
+
+  <section id="v-ajukan" hidden>
+    <div class="card" id="gt" hidden><svg class="mb" viewBox="0 0 90 110" aria-hidden="true" style="float:right;margin-left:12px"><use href="#c-bin"/></svg><h3>Dijemput setiap hari Rabu</h3><p>Jadwal berikutnya: <b class="nsun"></b></p><p class="mu">Hanya akun pengurus RT atau pemilik/penjaga kos yang bisa mendaftarkan. Penghuni kos cukup setor ke karung pilah dan jeriken, warga setor ke Pos RT setiap Selasa.</p><button class="btn" type="button" data-reg>Daftar sebagai RT/Kos</button></div>
+    <div class="card">
+      <h3>Daftar jemput hari Rabu</h3>
+        <p class="mu">Penjemputan hanya hari Rabu, satu pendaftaran per akun tiap minggu. Minimal 5 kg sampah anorganik atau 5 liter jelantah, tanpa biaya tunai. Ongkir Rp5.000 dipotong dari nilai sampah, dan gratis ongkir mulai 10 kg atau 10 liter. Jika belum cukup, lanjutkan pengumpulan atau antar sendiri (lihat tab Anorganik).</p>
+      <form id="f">
+        <div class="fg">
+          <label>Nama pencatat<input name="nama" required placeholder="Pengurus atau penjaga yang mencatat"></label>
+          <label>No. HP<input name="npm" required placeholder="Contoh: 0812xxxxxxxx"></label>
+          <label>No. WhatsApp<input name="hp" type="tel" required placeholder="08xxxxxxxxxx"></label>
+          <label>Area penjemputan<select name="area"><option value="Kampus Tamansari">Sekitar Tamansari</option><option value="Kampus Ranggamalela">Sekitar Ranggamalela</option><option value="Kampus Purnawarman">Sekitar Purnawarman</option></select></label>
+          <label class="w2">Titik kumpul<input name="alamat" required placeholder="Contoh: Pos RT 03, atau teras depan Kos Melati"></label>
+          <label class="w2">Mitra pengepul<select name="mitra" id="mt"></select></label>
+          <div class="mu" id="mti" style="grid-column:1/-1;margin-top:-6px"></div>
+          <div class="est w2" style="grid-column:1/-1;margin:0">Jadwal jemput: <b class="nsun"></b>. Daftar paling lambat hari Selasa.</div>
+        </div>
+        <h3>Jenis sampah dan perkiraan berat (kg)</h3>
+        <div class="fg" id="items"></div>
+        <div class="est">Estimasi: <b id="ek">0 kg</b> dengan nilai <b id="en">Rp0</b></div>
+        <button class="btn" type="submit">Daftarkan</button>
+      </form>
+    </div>
+  </section>
+
+  <section id="v-riwayat" hidden>
+    <div class="card" id="tl" style="margin-bottom:14px"></div>
+    <div class="card"><h3>Riwayat penjemputan</h3><div class="tw"><table><thead><tr><th>Kode</th><th>Jadwal</th><th>Lokasi</th><th>Berat</th><th>Nilai</th><th>Status</th><th></th></tr></thead><tbody id="hs"></tbody></table></div></div>
+  </section>
+
+  <section id="v-admin" hidden>
+    <div class="banner"><h2 id="abh">Selamat datang Mitra Pengepul di EcoTrade</h2><p>Pantau permintaan masuk, atur jadwal penjemputan, dan perbarui harga pengepulan dari sini.</p><a class="btn" href="#kelola">Kelola permintaan</a></div>
+    <div class="wl" id="mw">
+      <svg class="wl-art" viewBox="0 0 120 200" aria-hidden="true" style="width:40px;height:66px;right:22px"><use href="#c-man"/></svg>
+      <div class="wl-top"><span>Nilai sampah diproses</span><button class="wl-eye" id="me" type="button" aria-label="Tampilkan atau sembunyikan nilai">👁️</button></div>
+      <div class="wl-bal" id="mb3">Rp0</div>
+      <div class="wl-row"><div><small>Permintaan baru</small><b id="mq">0</b></div><div><small>Dijadwalkan</small><b id="md2">0</b></div><div><small>Rating warga</small><b id="mg2">-</b></div></div>
+      <div class="wl-act" style="grid-template-columns:minmax(0,1fr)"><button type="button" id="mo"><i>🟢</i>Buka</button></div>
+    </div>
+    <div class="card" style="margin-bottom:18px"><h3>Menu penting</h3><div class="qa"><a href="#kelola"><i>📋</i>Permintaan</a><a href="#laporan"><i>📈</i>Laporan</a><a href="#atur"><i>⚙️</i>Atur harga</a><a href="#peta"><i>🗺️</i>Peta mitra</a><button type="button" data-nf><i>🔔</i>Notifikasi</button><a href="#atur"><i>🏪</i>Profil usaha</a></div></div>
+    <div class="g4" id="as"></div>
+    <div class="card" style="margin-bottom:18px"><h3>Jadwal penjemputan</h3><div id="jd"></div></div>
+    <div class="card" id="rv" style="margin-bottom:18px"></div>
+    <div class="card" id="mc" style="margin-bottom:18px"></div>
+    <div class="card" id="fm" style="margin-bottom:18px" hidden></div>
+    <div class="card" id="pmt"><h3>Permintaan menunggu tindakan</h3><div class="tw"><table><thead><tr><th>Kode</th><th>Pemohon</th><th>Jadwal</th><th>Lokasi</th><th>Muatan</th><th>Status</th><th>Aksi</th></tr></thead><tbody id="aq"></tbody></table></div></div>
+  </section>
+
+  <section id="v-kelola" hidden>
+    <div class="card"><h3>Permintaan penjemputan masuk</h3><div class="tw"><table><thead><tr><th>Kode</th><th>Pemohon</th><th>Jadwal</th><th>Lokasi</th><th>Muatan</th><th>Status</th><th>Aksi</th></tr></thead><tbody id="ak"></tbody></table></div></div>
+  </section>
+
+  <section id="v-atur" hidden>
+    <div class="card"><h3>Atur harga pengepulan usahamu</h3><p class="mu" style="margin:0 0 12px">Harga akun Bank Sampah Bersinar menjadi harga acuan di kalkulator, stok, dan daftar harga. Harga mitra lain berlaku untuk usahanya sendiri.</p><div class="fg" id="ap"></div><button class="btn" id="sh" type="button">Simpan harga</button></div>
+    <div class="card" id="pf" style="margin-top:14px"></div>
+  </section>
+
+  <section id="v-peta" hidden>
+    <div class="g2">
+      <div class="card"><h3>Peta mitra pengepul sekitar kampus</h3>
+        <svg id="mp" viewBox="0 0 400 300" width="100%" role="group" aria-label="Peta skematis mitra pengepul"></svg>
+        <p class="mu">Peta skematis dengan data mitra contoh. Pilih penanda untuk melihat detail dan jalur ke kampus yang dilayani. <a href="https://www.google.com/maps/search/?api=1&amp;query=Universitas+Islam+Bandung" target="_blank" rel="noopener">Buka area Unisba di Google Maps</a></p>
+      </div>
+      <div class="card"><h3>Daftar mitra pengepul</h3><ul class="ls" id="ml"></ul><div id="md"></div></div>
+    </div>
+  </section>
+
+  <section id="v-anorganik" hidden>
+    <div class="g2">
+      <div class="card"><h3>Kalkulator Trash-to-Cash</h3>
+        <div class="fg"><label>Jenis sampah<select id="at"></select></label><label>Berat (kg)<input id="aw" type="number" min="0" step="0.1" placeholder="0"></label></div>
+        <div class="est">Estimasi nilai: <b id="av2">Rp0</b> <span class="mu" id="ah"></span></div>
+        <button class="btn" id="ab" type="button">Catat ke stok kolektif</button>
+        <p class="mu">Memakai harga acuan Bank Sampah Bersinar di prototipe ini. Hanya simulasi, harga di lapangan berubah-ubah.</p></div>
+      <div class="card"><h3>Stok kolektif titik kumpul</h3><div class="pg"><i id="ap2"></i></div><p id="am"></p><ul class="ls" id="al"></ul><div id="aa"></div><button class="lk" id="ac" type="button">Kosongkan stok</button><h3 style="margin-top:16px">Catatan setoran</h3><ul class="ls" id="lg1"></ul></div>
+    </div>
+    <div class="card" id="cmp" style="margin-bottom:18px"></div>
+    <div class="card"><h3>Antar sendiri: pengepul terdekat dari titik kumpul</h3>
+      <label style="display:flex;flex-direction:column;gap:5px;font-weight:600;font-size:13px;max-width:360px;margin-bottom:8px">Area titik kumpul<select id="ar"></select></label><ul class="ls" id="an"></ul></div>
+  </section>
+
+  <section id="v-jelantah" hidden>
+    <div class="g2">
+      <div class="card"><h3>Stok jelantah kolektif (Waste-to-Energy)</h3>
+        <div style="display:flex;gap:18px;align-items:flex-end"><div class="jar" aria-hidden="true"><i id="jf"></i></div><div><p id="jm" style="margin:0"></p><p class="mu" id="jv" style="margin:4px 0 0"></p></div></div>
+        <div class="fg" style="margin-top:14px"><label>Jelantah disetor (liter)<input id="jl" type="number" min="0" step="0.1" placeholder="0"></label><div class="w2" style="grid-column:1/-1"><span class="mu">Ukur pakai botol, tanpa timbangan (tekan tiap botol penuh):</span><div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:6px"><button class="gh" type="button" data-bt="0.6" style="width:auto">+ Botol 600 ml</button><button class="gh" type="button" data-bt="1.5" style="width:auto">+ Botol 1,5 liter</button></div></div></div><div class="est" id="jt" style="margin-top:12px"></div>
+        <button class="btn" id="jb" type="button">Catat setoran</button><div id="ja" style="margin-top:12px"></div><h3 style="margin-top:16px">Catatan setoran</h3><ul class="ls" id="lg2"></ul></div>
+      <div class="card"><h3>Nilai stok jelantah</h3><ul class="ls" id="jn"></ul><p class="mu">Biodiesel dihitung dari acuan HIP ESDM November 2026 (Rp14.312 per liter) dikali rendemen 90%. Harga beli pengepul hanya simulasi karena pasar jelantah berfluktuasi.</p></div>
+    </div>
+  </section>
+
+  <section id="v-tukar" hidden>
+    <div class="card" id="sdc" style="margin-bottom:14px"><h3>Alokasi manfaat bersama</h3>
+      <p style="margin:0 0 10px">Saldo kas bersama: <b id="sdv">Rp0</b></p>
+      <div class="fg"><label>Dipakai untuk<select id="sdt"></select></label><label>Nominal (Rp)<input id="sdn" type="number" min="5000" step="1000" placeholder="Minimal 5000"></label><label class="w2">Keterangan (terlihat oleh tamu)<input id="sdk" maxlength="80" placeholder="Contoh: 2 galon untuk dapur bersama"></label></div>
+      <button class="btn" id="sdb" type="button">Catat alokasi</button>
+      <p class="mu">Hasil penjualan kolektif dipakai kembali untuk kepentingan bersama, dan riwayatnya bisa dilihat tamu. Simulasi prototipe, tidak ada uang sungguhan yang berpindah.</p>
+      <ul class="ls" id="sdl"></ul></div>
+    <div class="g2">
+      <div class="card"><h3>Tukar poin untuk perlengkapan bersama</h3><p>Poin tersedia: <b id="pt">0</b></p><div id="rw2"></div></div>
+      <div class="card"><h3>Mitra dengan rating terbaik</h3><div id="lb"></div><p class="mu">Dihitung dari ulasan warga setelah penjemputan selesai.</p></div>
+    </div>
+  </section>
+
+  <section id="v-poster" hidden>
+    <div id="poster"></div>
+    <div class="poa"><button class="btn" id="pcet" type="button">Cetak poster</button><a class="btn" id="pwa" target="_blank" rel="noopener" href="https://wa.me/">Bagikan ke WhatsApp</a></div>
+    <p class="mu" style="text-align:center">Tempel poster di dekat wadah pilah, lalu bagikan ringkasannya ke grup WhatsApp kos atau RT. Ukuran cetak: A4.</p>
+  </section>
+
+  <section id="v-edukasi" hidden>
+    <div class="g2">
+      <div class="card"><h3>Panduan memilah sampah</h3><div id="gd"></div></div>
+      <div class="card"><h3>Kuis singkat</h3><div id="qz"></div></div>
+    </div>
+  </section>
+
+  <section id="v-laporan" hidden>
+    <div class="g2">
+      <div class="card"><h3>Sampah selesai per bulan (kg)</h3><svg id="rbc" viewBox="0 0 360 170" width="100%" role="img" aria-label="Grafik sampah per bulan"></svg></div>
+      <div class="card"><h3>Rekap per mitra</h3><div class="tw"><table style="min-width:320px"><thead><tr><th>Mitra</th><th>Permintaan</th><th>Berat</th></tr></thead><tbody id="rm"></tbody></table></div></div>
+    </div>
+    <div class="card"><h3>Ekspor data</h3><button class="btn" id="cs" type="button">Salin CSV</button><textarea id="ct" readonly rows="5" aria-label="Data CSV" style="width:100%;margin-top:10px;font:12px monospace;padding:8px;border:1px solid var(--bd);border-radius:9px;background:var(--in);color:var(--tx)"></textarea></div>
+  </section>
+
+  <section id="v-tentang" hidden>
+    <div class="g2">
+      <div class="card"><h3>Tentang EcoTrade</h3><p>EcoTrade adalah web 2-in-1 untuk sampah anorganik bernilai ekonomi (botol plastik PET, kardus, kaleng) dan minyak jelantah, tanpa instal aplikasi.</p><p>Penggunanya pengelola titik kumpul komunal: pengurus RT serta pemilik atau penjaga kos di wilayah percontohan sekitar UNISBA (Tamansari, Ranggamalela, dan Purnawarman), agar pencatatan akurat dan volume cepat terkumpul sehingga ongkos jemput efisien.</p><p class="mu">Sampah organik ditangguhkan sementara karena cepat membusuk dan berisiko bau jika ditampung.</p><div class="bgs" id="tdv"></div></div>
+      <div class="card"><h3>Selaras dengan SDG</h3><ul class="ls"><li><b>SDG 11</b><span class="mu">Kota dan permukiman berkelanjutan lewat pengepul lokal dan penjemputan terjadwal.</span></li><li><b>SDG 12</b><span class="mu">Konsumsi dan produksi bertanggung jawab lewat memilah dan mendaur ulang.</span></li><li><b>SDG 13</b><span class="mu">Penanganan perubahan iklim lewat emisi yang dihemat dari daur ulang dan jelantah.</span></li></ul></div>
+    </div>
+    <div style="margin-bottom:18px"><h3>Dibanding cara tradisional</h3><div class="card" style="margin-top:14px"><div class="tw"><table class="cmpt"><thead><tr><th>Pembeda</th><th>Gerobak sampah mingguan</th><th>Tukang rongsok keliling</th><th>EcoTrade</th></tr></thead><tbody><tr><td><b>Pengelolaan</b></td><td data-l="Gerobak sampah mingguan">Sampah tercampur</td><td data-l="Tukang rongsok keliling">Tidak menerima jelantah eceran</td><td data-l="EcoTrade">Anorganik dan jelantah terpilah, satu pintu</td></tr><tr><td><b>Uang</b></td><td data-l="Gerobak sampah mingguan">Warga membayar iuran</td><td data-l="Tukang rongsok keliling">Harga ditentukan sepihak</td><td data-l="EcoTrade">Harga acuan terbuka dan estimasi saldo langsung terlihat</td></tr><tr><td><b>Jadwal</b></td><td data-l="Gerobak sampah mingguan">Mingguan</td><td data-l="Tukang rongsok keliling">Tidak menentu</td><td data-l="EcoTrade">Terjadwal setiap Rabu</td></tr></tbody></table></div></div></div>
+    <div class="card"><h3>Model bisnis ringkas</h3><ul class="ls"><li><b>Agregator hiper-lokal</b><span class="mu">Tidak membangun gudang atau armada. EcoTrade menghubungkan titik kumpul RT dan kos dengan pengepul yang sudah ada.</span></li><li><b>Biaya penjemputan terkendali</b><span class="mu">Jemput hanya hari Rabu. Syarat minimal 5 kg atau 5 liter, ongkir dipotong dari nilai sampah (tanpa uang tunai), dan gratis ongkir mulai 10 kg atau 10 liter.</span></li><li><b>Pendapatan</b><span class="mu">Potongan ongkir penjemputan di bawah kuota, dan kemitraan dengan pengepul.</span></li></ul><p style="margin:12px 0 0"><button class="gh" id="tr0" type="button" style="width:auto">Ulangi tur bersama Si Tong</button></p></div>
+  </section>
+
+  <section id="v-harga" hidden>
+    <div class="card"><h3>Harga acuan</h3>
+      <p class="mu" style="margin:0 0 10px">Anorganik mengacu pada Bank Sampah Bersinar. Jelantah memakai harga beli simulasi.</p>
+      <div class="tw"><table style="min-width:320px"><thead><tr><th>Jenis</th><th>Harga beli</th><th>Poin hijau</th></tr></thead><tbody id="pr"></tbody></table></div>
+      <div class="est" style="margin-top:14px">Acuan nilai hilir: <b>HIP Biodiesel ESDM November 2026, Rp14.312 per liter</b>. Ini harga biodiesel jadi, bukan harga beli jelantah.</div>
+      <ul class="tip"><li>Bilas botol PET dan kaleng agar tidak berbau, lalu lepas tutup dan label botol.</li><li>Ratakan kardus dan lepaskan lakban supaya nilainya maksimal.</li><li>Simpan jelantah di jeriken tertutup, jangan dicampur air.</li></ul>
+      <p class="mu">Angka simulasi, belum dikonfirmasi ke Bank Sampah Bersinar, dan bisa berbeda di lapangan. Setiap mitra dapat menetapkan harga anorganiknya sendiri, bandingkan di tab Anorganik.</p>
+    </div>
+  </section>
+
+  <section id="v-pantau" hidden>
+    <div class="g4" id="sus"></div>
+    <div class="card"><h3>Semua penjemputan (hanya lihat)</h3><div class="tw"><table><thead><tr><th>Kode</th><th>Akun</th><th>Jadwal</th><th>Mitra</th><th>Muatan</th><th>Status</th></tr></thead><tbody id="sr"></tbody></table></div></div>
+  </section>
+
+  <section id="v-akun" hidden>
+    <div class="g2">
+      <div class="card"><h3>Akun RT / Kos</h3><ul class="ls" id="sua"></ul></div>
+      <div class="card"><h3>Akun mitra</h3><ul class="ls" id="sum"></ul></div>
+    </div>
+  </section>
+
+  </div>
+  <footer>© 2026 EcoTrade. Prototipe layanan pengepulan sampah, bukan situs resmi Unisba.</footer>
+</div>
+<div id="np" hidden><div id="npb"></div></div>
+<nav id="fb" aria-label="Menu utama"></nav>
+<div id="mx" hidden><div class="mxb" id="mxb"></div></div>
+<div id="cm" hidden><div class="mxb" id="cmb"></div></div>
+<div id="toast" role="status"></div>
+<script src="script.js"></script>
+</body>
+</html>
